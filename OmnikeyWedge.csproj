@@ -1,0 +1,24 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <UseWindowsForms>true</UseWindowsForms>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+        <!-- Shown in the exe's Properties > Details tab -->
+    <Product>OmnikeyWedge</Product>
+    <AssemblyTitle>OmnikeyWedge - OMNIKEY card reader keyboard wedge</AssemblyTitle> <!-- "File description" -->
+    <Company>pBSoft</Company>
+    <Authors>Paul Bryson</Authors>
+    <Copyright>Copyright © 2026 pBSoft</Copyright>
+    <Version>1.0.0</Version>  <!-- sets both "File version" and "Product version" -->
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Embeds Authors in the exe so the tray "About" box can show it -->
+    <AssemblyMetadata Include="Authors" Value="$(Authors)" />
+  </ItemGroup>
+
+</Project>
